@@ -1,1 +1,4 @@
 Welcome to the Angela_Ng wiki! My name is Angela and I am a fourth year Bioinformatics and Computational Biology specialist and Computer Science major.
+
+## Course Journal
+1. [Account Setup](https://github.com/bcb420-2023/Angela_Ng/wiki/Account-Setup)
