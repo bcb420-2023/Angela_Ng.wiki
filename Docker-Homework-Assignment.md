@@ -15,10 +15,21 @@
 2. Read through a [Docker Tutorial](https://docs.docker.com/get-started/02_our_app/) on how to create and build a container image.
 3. Clone `Angela_Ng` repository onto my local computer to be able to commit my files.
 4. Create a subdirectory for this homework assignment.
-5. Create a Dockerfile with the FROM command to use the bcb420-base-image as the base for my image.  Use two RUN commands to add the DESeq2 and pheatmap package.  Tw commands are needed since DESeq2 is from Bioconductor while pheatmap is from CRAN.
-6. Build the container image with the command: 
-`docker build '/Users/angela/Documents/BCB420/bcb420_code/Angela_Ng/Docker_HW'`   
+5. Create a Dockerfile with the FROM command to use the bcb420-base-image as the base for my image.  Use two RUN commands to add the DESeq2 and pheatmap package.  Two commands are needed since DESeq2 is from Bioconductor while pheatmap is from CRAN.
+6. Open terminal and build the container image with the command: 
+``` bash
+docker build '/Users/angela/Documents/BCB420/bcb420_code/Angela_Ng/Docker_HW'
+```
+7. Run the new image with the command:
+```bash
+docker run -e PASSWORD=changeit \
+  -v "$(pwd)":/home/rstudio/projects \
+  -p 8787:8787 \
+  sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb
+```
+8. Rename the image with `docker tag sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb bcb420/`
 ## Results
+A new image was successfully created with the two R packages DESeq2 and pheatmap.  The new image was successfully built.  After running the build command the terminal showed the new image name as `sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb`
 ## Conclusion
 ## Outlook
 ## Issues Encountered
