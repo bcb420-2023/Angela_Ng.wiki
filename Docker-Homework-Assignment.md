@@ -54,6 +54,6 @@ but this still gave an error.  The error said that it wasn't able to find the im
 * Rename the image with `docker tag sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb {name of new image}`.  `sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb` is the name Docker assigned the image when it was built.
 * To build an image where the Dockerfile is in github you can do `docker build {link to the repo where the Dockerfile is located}`  
 ## References
-Docker. (2023). docker build. https://docs.docker.com/engine/reference/commandline/build/
-Docker. (2023). Get started. https://docs.docker.com/get-started/
-Srivastav P. (2023) Docker for Beginner. https://docker-curriculum.com/
+* Docker. (2023). docker build. https://docs.docker.com/engine/reference/commandline/build/
+* Docker. (2023). Get started. https://docs.docker.com/get-started/
+* Srivastav P. (2023) Docker for Beginner. https://docker-curriculum.com/
