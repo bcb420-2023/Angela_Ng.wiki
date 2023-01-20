@@ -20,8 +20,8 @@
 ``` bash
 docker build '/Users/angela/Documents/BCB420/bcb420_code/Angela_Ng/Docker_HW'
 ```
-The image was successfully built.  The image is named `sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb`. Note there are instructions below to rename it in the `Key Notes` section of this wiki page.
-7. Run the new image with the command:
+The image was successfully built.  The image is named `sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb`. Note there are instructions below to rename it in the `Key Notes` section of this wiki page. \
+7. Run the container built from the new image with the command:
 ```bash
 docker run -e PASSWORD=changeit \
   -v "$(pwd)":/home/rstudio/projects \
@@ -32,7 +32,7 @@ docker run -e PASSWORD=changeit \
 9. Create a new RNotebook.
 10. Complete the tasks for the RNotebook as outlined above i.e. create a matrix with random numbers, name the columns and rows, and calculate the fold change per gene.
 ## Results
-A new image was successfully created with the two R packages DESeq2 and pheatmap.  The new image was successfully built.  After running the build command the terminal showed the new image name as `sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb`.  Checking the Docker desktop app and running `docker images` I was able to see the new image successfully.  A new RNotebook with code to complete the tasks listed above was successfully knitted and saved to the directory I specified on my computer.
+A new image was successfully created with the two R packages DESeq2 and pheatmap.  The new image was successfully built.  After running the build command the terminal showed the new image name as `sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb`.  Checking the Docker desktop app and running `docker images` in the terminal I was able to see the new image built successfully.  A new RNotebook with code to complete the tasks listed above was successfully knitted and saved to the directory I specified on my computer.
 ## Conclusion
 This was a very good learning experience as I got to create my own Docker image.  Additionally, I was able create my first file and successfully run code in the Docker container.  This deepened my understanding of Docker and got me familiar with the steps I will need to take to use Docker in the future for assignments and other projects.
 ## Outlook
@@ -42,7 +42,7 @@ This homework assignment gave me more confidence using Docker.  Docker was more 
  `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 Docker_HW`.  \
 It gave an error that the repository name must be lowercase.  I then changed it to \
 `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 docker_hw`, \
-but this still gave an error.  The error said that it wasn't able to find the image `docker_hw`.  This led me to think that images hosted on Dockerhub and locally use different build commands.  \
+but this still gave an error.  The error said that it wasn't able to find the image `docker_hw`.  This led me to think that images hosted on Dockerhub and those stored locally use different build commands.  
 ## Key Notes
 * An image is a template that defines how a container will be realized.
 * A container is a runtime instance of a Docker image. 
@@ -50,7 +50,7 @@ but this still gave an error.  The error said that it wasn't able to find the im
 * The docker image only needs to be built once.
 * Clone the repository onto my local machine and put the files in there so they can be committed to the remote once finished.
 * In the Dockerfile to install CRAN packages and Bioconductor packages the RUN commands are in a different format. 
-* Remember to use '\' in the Dockerfile to split up a line
+* Remember to use '/\' in the Dockerfile to split up a line
 * Rename the image with `docker tag sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb {name of new image}`.  `sha256:cfe857f428c8b2d4b818d22d349bfa17f883fc4a0eabb` is the name Docker assigned the image when it was built.
 * To build an image where the Dockerfile is in github you can do `docker build {link to the repo where the Dockerfile is located}`  
 ## References
