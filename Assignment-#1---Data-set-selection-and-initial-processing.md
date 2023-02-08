@@ -2,9 +2,16 @@
 * **Main objective**- 
 ### Smaller objectives
 ## Duration
-* Estimated time: 
+* Estimated time: 8 hours
 * Actual time:
 ## Procedure
+1. Use the GEOMetadb package from Bioconductor to select a bulk RNASeq dataset that interests me and meets the assignment requirements.  Requirements for this dataset are:
+* A dataset of native, healthy human cells or tissue
+* An interesting experiment where the conditions reflect some biological property like a physiological response
+* Coverage is as complete as possible, i.e. measures expression fro greater than a small subset of genes
+* High quality experiment with biological replicates performed with mature experimental platforms and best-practice procedures
+2. Claim the dataset on the Student Wiki and have it approved.
+3. Read the associated paper to gain a better understanding of the dataset and what methods they have used to produce the data.
 ## Results
 ## Outlook 
 ## Issues Encountered
