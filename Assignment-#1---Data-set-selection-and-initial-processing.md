@@ -57,3 +57,19 @@ docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:
 * Using bibtex makes citations much easier.  Get the bibtex for each paper, put them in a `.bib` file and mention to use that file in the header of the Rmd file.
 * It's important to know your data thoroughly and think about what techniques will work best for your data. 
 ## References
+1. Auguie, Baptiste, Anton Antonov, and Maintainer Baptiste Auguie. 2017. “Package ‘gridExtra’.” Miscellaneous Functions for “Grid” Graphics.
+2. “Cufflinks.” n.d. http://cole-trapnell-lab.github.io/cufflinks/cufflinks/.
+3. Davis, Sean, and Paul Meltzer. 2007. “GEOquery: A Bridge Between the Gene Expression Omnibus (GEO) and BioConductor.” Bioinformatics 14: 1846–47.
+4. “HMCN2 Hemicentin 2 Homo Sapiens.” n.d. https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=256158#summary.
+5. “How to Use biomaRt with Ensembl Build 37.” n.d. https://support.bioconductor.org/p/62064/.
+6. Koch, Clarissa M, Stephen F Chiu, Mahzad Akbarpour, Ankit Bharat, Karen M Ridge, Elizabeth T Bartom, and Deborah R Winter. 2018. “A Beginner’s Guide to Analysis of RNA Sequencing Data.” American Journal of Respiratory Cell and Molecular Biology 59 (2): 145–57.
+7. Morgan, Martin. 2022. BiocManager: Access the Bioconductor Project Package Repository. https://cran.r-project.org/package=BiocManager.
+8. Müller, Kirill, and Hadley Wickham. 2022. Tibble: Simple Data Frames.
+9. R Core Team. 2022. R: A Language and Environment for Statistical Computing. Vienna, Austria: R Foundation for Statistical Computing. https://www.r-project.org/.
+10. Ritchie, Matthew E, Belinda Phipson, DI Wu, Yifang Hu, Charity W Law, Wei Shi, and Gordon K Smyth. 2015. “Limma Powers Differential Expression Analyses for RNA-Sequencing and Microarray Studies.” Nucleic Acids Research 43 (7): e47–47.
+11. Robinson, Mark D, Davis J McCarthy, and Gordon K Smyth. 2010. “edgeR: A Bioconductor Package for Differential Expression Analysis of Digital Gene Expression Data.” Bioinformatics 26 (1): 139–40.
+12. Smedley, Damian, Syed Haider, Benoit Ballester, Richard Holland, Darin London, Gudmundur Thorisson, and Arek Kasprzyk. 2009. “BioMart–Biological Queries Made Easy.” BMC Genomics 10 (1): 1–12.
+13. Sweet, Mary E, Andrea Cocciolo, Dobromir Slavov, Kenneth L Jones, Joseph R Sweet, Sharon L Graw, T Brett Reece, et al. 2018. “Transcriptome Analysis of Human Heart Failure Reveals Dysregulated Cell Adhesion in Dilated Cardiomyopathy and Activated Immune Pathways in Ischemic Heart Failure.” BMC Genomics 19: 1–14.
+14. Wickham, Hadley. 2016. Ggplot2: Elegant Graphics for Data Analysis. Springer-Verlag New York. https://ggplot2.tidyverse.org/.
+15. Wickham, Hadley, Romain François, Lionel Henry, and Kirill Müller. 2022. Dplyr: A Grammar of Data Manipulation. https://cran.r-project.org/package=dplyr.
+16. Wickham, Hadley, and Maintainer Hadley Wickham. 2017. “Package ‘Tidyr’.” Easily Tidy Data with’spread’and’gather ()’Functions.
