@@ -46,7 +46,7 @@ From lecture the 4 subtypes of ovarian cancer are differentiated, immunoreactive
 
 **6.Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
-When gene set size was limited to 5 to 200 there were no annotations of TFEC found in any of the pathways returned by g:Profiler.  Changing the gene set size back to 1 to 1000 there were also no annotations of TFEC found in any of the pathways returned by g:Profiler.
+When gene set size was limited to 5 to 200 there were no annotations of TFEC found in any of the pathways returned by g:Profiler.  Changing the gene set size back to 1 to 1000 there were also no annotations of TFEC found in Reactome and Wiki pathways.  However, in GO Biological Process it showed annotations in response to stimulus, response to stress, cellular response to stimulus, and positive regulation of biological process.  These terms are still pretty general indicating it is rather high on the hierarchy and thus were filtered out when the gene set size was limited. 
 
 ## Conclusion and Outlook
 
