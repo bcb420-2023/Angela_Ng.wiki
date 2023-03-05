@@ -16,27 +16,28 @@
 6. Answer questions based on what g:Profiler returned in the enrichment analysis.
 ## Results
 **1. What is the top term returned in each data source?**
-GO Biological Process: immune system process
-Reactome: immune system
+
+GO Biological Process: immune system process <br>
+Reactome: immune system <br>
 Wiki pathways: allograft rejection
 
 **2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)**
 
-GO Biological Process: immune system process has 2683 genes
-Reactome: immune system has 2041 genes
+GO Biological Process: immune system process has 2683 genes <br>
+Reactome: immune system has 2041 genes <br>
 Wiki pathways: allograft rejection has 88 genes
 
 **3. How many genes from our query are found in the above genesets?**
 
-GO Biological Process: 290 genes in immune system process from our query are found in the above genesets
-Reactome: 220 genes in immune system from our query are found in the above genesets
+GO Biological Process: 290 genes in immune system process from our query are found in the above genesets <br>
+Reactome: 220 genes in immune system from our query are found in the above genesets <br>
 Wiki pathways: 32 genes in allograft rejection from our query are found in the above genesets
 
 **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
 
 Limiting the size of the returned genesets changed the results for GO biological process and Reactome.  The new results are
-GO Biological Process: Antigen processing and presentation (108 genes and 42 in common with our query)
-Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (181 genes and 47 in common with our query)
+GO Biological Process: Antigen processing and presentation (108 genes and 42 in common with our query) <br>
+Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (181 genes and 47 in common with our query) <br>
 Wiki pathways: Allograft rejection (88 genes and 32 in common with our query)
 
 **5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
