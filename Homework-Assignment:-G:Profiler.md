@@ -59,4 +59,5 @@ In the given geneset it is most likely the immunoreactive subtype of ovarian can
 * Limiting the size of returned gene sets can change the results, because GO is hierarchy so terms are propagated up and get enrichment in parent.  Limiting the size of the returned gene sets gives more specific gene sets.
 
 ## References
-Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g: Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). _Nucleic acids research_, 47(W1), W191-W198.
+1. Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g: Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). _Nucleic acids research_, 47(W1), W191-W198.
+2. Verhaak, R. G., Tamayo, P., Yang, J. Y., Hubbard, D., Zhang, H., Creighton, C. J., ... & Meyerson, M. (2012). Prognostically relevant gene signatures of high-grade serous ovarian carcinoma. _The Journal of clinical investigation_, 123(1).
