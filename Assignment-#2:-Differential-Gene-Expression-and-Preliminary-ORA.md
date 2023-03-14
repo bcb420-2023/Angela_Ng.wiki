@@ -8,12 +8,12 @@
 
 ## Procedure
 ### Differential Gene Expression
-1. Include an introduction with a brief summary of what was done in assignment 1 i.e. how the data got to this state for assignment 2.
+1. Include an introduction with a brief summary of what was done in Assignment 1 i.e. how the data got to this state for Assignment 2.
 2. Redo the density plots of the normalized and filtered data and include it in the Appendix.
 3. Revisit MDS plot from Assignment 1 to decide what factors to include in model.
 4. Create model to be used in calculation of differential expression.
-5. Apply empirical Bayes to compute differential expression for the model.  Use Benjamni - hochberg for multiple hypothesis correction.
-6. Visualize number of differentially expressed genes with Volcano plot.
+5. Apply empirical Bayes to compute differential expression for the model.  Use Benjamini-Hochberg for multiple hypothesis correction.
+6. Visualize number of differentially expressed genes with volcano plot.
 7. Visualize top hits with heatmap.  
 ### Over Representation Analysis (ORA)
 1. Divide the genes into statistically significantly up-regulated and down-regulated.
@@ -27,9 +27,9 @@
 5. Answer interpretation questions including looking for publications that would support some of the results seen.
 
 ## Results
-In this assignment, we found that 6179 out of 12381 genes that are significantly differentially expressed with a threshold of 0.05.  After applying Benjamini-Hochberg for p-value correction there were 5236 genes significantly differentially expressed using the same threshold of 0.05.  The heatmaps showed clustering within cohorts and NF samples cluster very nicely together and are distinct from DCM and ICM.  ICM also clusters with other ICM samples but to a lesser degree than NF.    It seems genes up0regulated in NF are down-regulated in ICM and DCM and vice versa.  The threshold over-representation analysis showed dominant themes in mitochondria, metabolic processes, and gene expression such as in transcription and translation.
+In this assignment, we found that 6179 out of 12381 genes that are significantly differentially expressed with a threshold of 0.05.  After applying Benjamini-Hochberg for p-value correction there were 5236 genes significantly differentially expressed using the same threshold of 0.05.  The heatmaps showed clustering within cohorts and NF samples cluster very nicely together and are distinct from DCM and ICM.  ICM also clusters with other ICM samples but to a lesser degree than NF.    It seems genes up-regulated in NF are down-regulated in ICM and DCM and vice versa.  The threshold over-representation analysis showed dominant themes in mitochondria, metabolic processes, and gene expression such as in transcription and translation.
 
-The publication by (Rosenbaum, Agre, and Pereira 2020) supported the authors' findings in that differentially expressed genes are implicated in transcription and translation.  (Dang et al. 2020) also had similar findings that in ICM enriched pathways were found in mitochondria and gene expression such as in post-translational modification.  (Dang et al. 2020) also used (Sweet et al. 2018)'s findings from this data set to validate their own and found the results to be consistent.
+The publication by (Rosenbaum, Agre, and Pereira 2020) supported the authors' findings in that for DCM differentially expressed genes are implicated in transcription and translation.  (Dang et al. 2020) also had similar findings that in ICM enriched pathways were found in mitochondria and gene expression such as in post-translational modification.  (Dang et al. 2020) also used (Sweet et al. 2018)'s findings from this data set to validate their own and found the results to be consistent.
 
 ## Conclusion and Outlook
 
@@ -40,7 +40,7 @@ It is also reassuring to see that I am able to replicate results the authors got
 This leaves me optimistic for future assignments in being able to get good results from this data and or reproducing the authors' results.
 
 ## Issues Encountered
-* When trying to use `Biobase::ExpressionSet` the assay data cannot have duplicates.  Originally, in assignment 1 I found there were 6 genes with duplicates and kept them in.  I have decided to remove them from the dataset at this point partly due to this error and the fact that the duplicated genes are each duplicated once so in total each has two counts.  This does not seem like a significant amount of duplication and it seems like it might be due to an error in measurement for example.
+* When trying to use `Biobase::ExpressionSet` the assay data cannot have duplicates.  Originally, in Assignment 1 I found there were 6 genes with duplicates and kept them in.  I have decided to remove them from the dataset at this point partly due to this error and the fact that the duplicated genes are each duplicated once so in total each has two counts.  This does not seem like a significant amount of duplication and it seems like it might be due to an error in measurement for example.
 * It was difficult making the column labels readable for the complex heatmap.  This was solved by changing the font size by adding the argument `column_names_gp = gpar(fontsize = 7)`.  Complex heatmap's other settings such as the width of each column can be changed too, for example `width = ncol(heatmapMatrix)*unit(2, "mm")`.
 
 ## Extra notes
