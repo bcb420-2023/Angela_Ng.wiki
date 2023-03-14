@@ -22,6 +22,7 @@
 * Correction method: fdr
 * GO electronic annotations: excluded
 4. Visualize the Manhattan plots.
+5. Answer interpretation questions including looking for publications that would support some of the results seen.
 ## Results
 
 ## Conclusion and Outlook
