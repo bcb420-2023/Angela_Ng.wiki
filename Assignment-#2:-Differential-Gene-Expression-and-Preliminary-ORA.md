@@ -47,6 +47,10 @@ This leaves me optimistic for future assignments in being able to get good resul
 * About half of the genes were differentially expressed both before and after correction.  This is quite surprising to me and makes me think the authors have potentially done some filtering of the data as their data analysis procedure is not well documented.
 * In G:Profiler's R package `gprofiler2` they do not have Benjamini-Hochberg as an option for the correction method, so instead I opted to use FDR.
 * After Assignment 1, I decided to redo the density without applying any log2, because when log2 was applied it seemed like most of the data was at zero and there was a long tail.  This can indicate the data was already log transformed.  After removing the log2 the plot had a distribution that more closely resembled the normal distribution and made more sense. 
+* Remember to make sure assignment compiles with docker by using 
+```bash
+docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2023 /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
+```
 
 ## References
 1. Dang, Haiming, Yicong Ye, Xiliang Zhao, and Yong Zeng. 2020. “Identification of Candidate Genes in Ischemic Cardiomyopathy by Gene Expression Omnibus Database.” BMC Cardiovascular Disorders 20 (1): 1–10.
