@@ -17,9 +17,12 @@
 * enrichment statistic- weighted
 * maximum gene set size- 200
 * minimum gene set size- 15
-6. Click Run
+6. Click Run.
+7. Once the analysis is done click the bar on the left where it shows reports and the status.  Then click `Success` and a popup of an html of the report will open in your default browser.
+
 ## Results
 **1.Explain the reasons for using each of the above parameters.**
+The 
 **2.What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:**
 **1.What is its pvalue, ES, NES and FDR associated with it.**
 **2.How many genes in its leading edge?**
@@ -30,7 +33,9 @@
 * Make sure to use gene set permutation
 * The output files are stored under `/Users/user_on_my_computer/gsea_home/`
 * To stop an analysis need to stop the application.
-* You can also run GSEA from the command line
+* You can also run GSEA from the command line.
+* As the analysis is running if you click the line at the very bottom next to the time you can get a popup of the messages.  It shows how many times the gene set has been shuffled and how long it took.  It took 478s.
 
 ## References
 1. Subramanian, A., Tamayo, P., Mootha, V., Mukherjee, S., Ebert, B., & Gillette, M. et al. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings Of The National Academy Of Sciences, 102(43), 15545-15550. doi: 10.1073/pnas.0506580102
+2. Mootha, V., Lindgren, C., Eriksson, KF. et al. PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nat Genet 34, 267–273 (2003). https://doi.org/10.1038/ng1180
