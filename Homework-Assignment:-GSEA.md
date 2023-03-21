@@ -19,14 +19,51 @@
 * minimum gene set size- 15
 6. Click Run.
 7. Once the analysis is done click the bar on the left where it shows reports and the status.  Then click `Success` and a popup of an html of the report will open in your default browser.
+8. Read through the report and answer questions below.
 
 ## Results
 **1.Explain the reasons for using each of the above parameters.**
-The 
+
+The number of permutations was 1000, this is the default.  For a more stabilized p-value it can be increased to 2000, but it will take time.  For an initial exploratory analysis, 1000 should be sufficient.  The ranked list is the one provided, we don't want GSEA to calculate the ranks on our data since it is RNASeq data and GSEA was originally built for microarray data.  Thus our ranks from edgeR (specialized for RNASeq) will give better results.  Set collapse/remap to gene symbols as `No_Collapse` since we've already mapped them to gene symbols so we don't want to remap them in GSEA.  The enrichment statistic is set to `weighted` this is the default and affects the enrichment score.  Maximum gene set size is set to 200, because some really large gene sets/pathways can be returned but it is better to have smaller more specific ones.  This is still a good size to get specific results but not limit our results too much.  The minimum gene set size is set to 15 to remove some of the noise or one-offs.
+
 **2.What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:**
+
 **1.What is its pvalue, ES, NES and FDR associated with it.**
 **2.How many genes in its leading edge?**
 **3.What is the top gene associated with this geneset.**
+
+**Mesenchymal**
+
+* Top gene set returned: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+
+1. What is its pvalue, ES, NES and FDR associated with it.
+* pvalue: 0.000 (Note I suspect it's just very small and cannot be shown due to rounding.)
+* ES: 0.87
+* NES: 2.55
+* FDR: 0.000 (Note I suspect it's just very small and cannot be shown due to rounding.)
+
+2. How many genes in its leading edge?
+* 82 genes
+
+3. What is the top gene associated with this geneset.
+* top gene associated with gene set: FBN1
+
+**Immunoreactive**
+
+* Top gene set returned: HALLMARK_INTERFERON_ALPHA_RESPONSE
+
+1. What is its pvalue, ES, NES and FDR associated with it.
+* pvalue: 0.000 (Note I suspect it's just very small and cannot be shown due to rounding.)
+* ES: -0.86
+* NES: -2.88
+* FDR: 0.000 (Note I suspect it's just very small and cannot be shown due to rounding.)
+
+2. How many genes in its leading edge?
+*  58 genes
+
+3. What is the top gene associated with this geneset.
+* top gene associated with gene set: PROCR
+
 ## Conclusion and Outlook
 
 ## Extra notes
@@ -35,6 +72,9 @@ The
 * To stop an analysis need to stop the application.
 * You can also run GSEA from the command line.
 * As the analysis is running if you click the line at the very bottom next to the time you can get a popup of the messages.  It shows how many times the gene set has been shuffled and how long it took.  It took 478s.
+* Some values like the pvalue seem to be very small and show 0 due to rounding limitations.  I tried different result formats such as html vs plain text and couldn't find the number other than 0.
+* Note the results show size of the gene set and details for the leading edge.  to calculate the number of genes in the leading edge, I did gene set size multiplied by the tags which is in percent.
+* To get the top gene associated with the gene set click details and scroll to the bottom.
 
 ## References
 1. Subramanian, A., Tamayo, P., Mootha, V., Mukherjee, S., Ebert, B., & Gillette, M. et al. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings Of The National Academy Of Sciences, 102(43), 15545-15550. doi: 10.1073/pnas.0506580102
