@@ -3,7 +3,7 @@
 * Perform a GSEA preranked analysis with set parameters.
 ## Duration
 * Estimated time: 1 hour
-* Actual time:  hour
+* Actual time: 1.5 hours
 ## Procedure
 1. Use the R snippet provided in lecture 10 to get the latest release from the Bader lab of gene sets.  The one used here is from March 2, 2023 and no IEA.
 2. Download GSEA from the [Downloads page of GSEA](http://www.gsea-msigdb.org/gsea/downloads.jsp).
@@ -26,10 +26,14 @@
 
 The number of permutations was 1000, this is the default.  For a more stabilized p-value it can be increased to 2000, but it will take time.  For an initial exploratory analysis, 1000 should be sufficient.  The ranked list is the one provided, we don't want GSEA to calculate the ranks on our data since it is RNASeq data and GSEA was originally built for microarray data.  Thus our ranks from edgeR (specialized for RNASeq) will give better results.  Set collapse/remap to gene symbols as `No_Collapse` since we've already mapped them to gene symbols so we don't want to remap them in GSEA.  The enrichment statistic is set to `weighted` this is the default and affects the enrichment score.  Maximum gene set size is set to 200, because some really large gene sets/pathways can be returned but it is better to have smaller more specific ones.  This is still a good size to get specific results but not limit our results too much.  The minimum gene set size is set to 15 to remove some of the noise or one-offs.
 
+It is also important to use gene set permutation versus class label permutation.  The reason being we have RNASeq data and a precomputed ranked list so doing class label permutation would be suboptimal and would give a list worse than edgeR.
+
 **2.What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:**
 
 **1.What is its pvalue, ES, NES and FDR associated with it.**
+
 **2.How many genes in its leading edge?**
+
 **3.What is the top gene associated with this geneset.**
 
 **Mesenchymal**
@@ -66,6 +70,14 @@ The number of permutations was 1000, this is the default.  For a more stabilized
 
 ## Conclusion and Outlook
 
+GSEA is a non-threshold gene set analysis meaning it doesn't use arbitrary cutoffs for differential expression significance as seen in thresholded gene set analysis.  This can allow a different set of pathways and results to be seen since there could be many genes that are weaker signals and are almost significant according to this threshold but do not reach it so they are not considered.  However, many weak signals can account for a stronger signal and thresholded gene set analysis would miss this.  
+
+It is also important to note that a GSEA results in a list of biologial pathways but these pathways might still be very general and not that informative so it's important to play around with the settings and lower the gene set size for more specific results. 
+ 
+When completing this homework assignment I found the GUI of GSEA easy to use and has a lot of useful information and functions such as seeing the status of your analysis, time taken, and how many times the gene set has been shuffled.  The results are also easy to interpret and in a user friendly format.  I can see why GSEA is popular among so many people and experimentalists as it is easy to use even for those with no coding background.
+
+I am also surprised that a large amount of pathways show a p-value of 0 for the top results.  It's good that it means there are a lot of significant results however it makes it hard to compare so even if the p-values are really small it would still be nice to compare them, perhaps indicating a number times 10 to a negative exponent would be helpful when more details are clicked. 
+ 
 ## Extra notes
 * Make sure to use gene set permutation
 * The output files are stored under `/Users/user_on_my_computer/gsea_home/`
