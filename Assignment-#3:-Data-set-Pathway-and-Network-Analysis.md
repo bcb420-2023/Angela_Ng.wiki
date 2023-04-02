@@ -8,7 +8,7 @@
 * Actual time:  hours
 
 ## Procedure
-1. Get the ranked set of genes from Assignment #2.
+1. Get the differential expression data from Assignment #2 and calculate the ranked gene list.
 ## Results
 
 ## Outlook 
