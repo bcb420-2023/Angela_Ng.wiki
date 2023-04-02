@@ -1,0 +1,19 @@
+## Objective
+* Conduct non-thresholded gene set enrichment analysis.
+* Visualize gene set enrichment analysis in Cytoscape.
+* Perform interpretation and view results in greater detail.
+
+## Duration
+* Estimated time:  hours
+* Actual time:  hours
+
+## Procedure
+1. Get the ranked set of genes from Assignment #2.
+## Results
+
+## Outlook 
+
+## Issues Encountered
+
+## Key Notes
+## References
