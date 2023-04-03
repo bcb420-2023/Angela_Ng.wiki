@@ -16,4 +16,5 @@
 ## Issues Encountered
 
 ## Key Notes
+* Initially tried q-value of 0.1 and 1.0 but very few nodes.  When tried to make graph sparser there were even fewer nodes.
 ## References
