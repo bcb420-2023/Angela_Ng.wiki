@@ -34,5 +34,6 @@
   
 ## Key Notes
 * Initially tried q-value of 0.1 but very few nodes.  When tried to make graph sparser by decreasing the p and q-values there were even fewer nodes.  To get more nodes and edges in the graph the q-value needs to be made more permissive in the enrichment map creation step.  Once the graph is created the max p and q-values correspond to the max value given when the network was created.
+* To create the summary network go to AutoAnnotate panel on the left and click the hamburger menu then create summary networks.
 
 ## References
